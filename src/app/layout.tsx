@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Header from "./componentes/header/header";
 import Footer from "./componentes/footer/footer";
 
-import './page.module.css'
+import './page.css'
+import styles from './page.module.css'
 
 export const metadata: Metadata = {
   title: "Viagens Fáceis",
